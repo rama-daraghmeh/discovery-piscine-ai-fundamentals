@@ -1,0 +1,88 @@
+# MESSAGE 1
+
+- Tool used: ChatGPT
+
+- Original prompt:
+write me an email for my boss
+
+- Result:
+ChatGPT asked what I wanted to tell my boss and provided examples such as requesting a day off, explaining a problem, giving a work update, or asking for permission. It requested the purpose of the email before writing it.
+
+- Improved prompt:
+I am a Project Manager at Lumio, a 40-person company that manufactures lamps and light fittings. Our company is moving its headquarters from Light City to Magrathea in five weeks, and I have decided to move with the company.
+
+Write a professional email to my manager, Marek, asking for clarification about the relocation arrangements.
+
+I want to know:
+- The exact moving date and time.
+- What employees need to prepare before the move.
+- Which relocation expenses or arrangements will be covered by the company.
+
+Use a polite and professional tone. Keep the email clear, concise, and well-structured.
+
+- Result:
+ChatGPT generated a complete professional email addressed to Marek. It asked about the exact moving date and time, employee preparations, and relocation expenses covered by the company. It also included a polite introduction, a clear structure, and a professional closing.
+
+- What made the difference:
+The improved prompt provided specific context about the company relocation, the sender's role, the recipient, and the exact information needed, allowing ChatGPT to generate a complete and relevant email.
+
+
+# MESSAGE 2
+
+- Tool used: ChatGPT
+
+- Original prompt:
+dinner idea
+
+- Result:
+ChatGPT suggested Creamy Chicken Pasta, an affordable and easy meal for four people. It provided ingredients, preparation instructions, an estimated cost of 4–6 JOD, and explained why the meal is suitable for children.
+
+- Improved prompt:
+I am a Project Manager at Lumio. I live with my partner and our two children, aged 9 and 6.
+
+Our family is preparing to move to Magrathea in five weeks, so we have many moving boxes to organize and very little time for cooking.
+
+Suggest one easy, delicious, and affordable dinner for my family of four, including two children.
+
+The meal should:
+- Take no more than 30 minutes to prepare.
+- Use simple and easily available ingredients.
+- Be suitable for children.
+- Require minimal preparation and cleanup.
+- Have an estimated total cost in JOD.
+
+Provide the ingredients, step-by-step instructions, preparation time, and estimated cost.
+
+- Result:
+ChatGPT suggested One-Pot Creamy Chicken Pasta. It provided ingredients and quantities, step-by-step instructions, a preparation time of 25–30 minutes, and an estimated total cost of 5.50 JOD. It also explained why the meal suits the family and suggested a simple vegetable side dish.
+
+- What made the difference:
+Providing family details, moving circumstances, time and budget constraints helped ChatGPT generate a more practical and personalized dinner suggestion.
+
+
+# MESSAGE 3
+
+- Tool used: ChatGPT
+
+- Original prompt:
+explain pensions
+
+- Result:
+ChatGPT provided a general explanation of pensions, including what they are, how they work, three common types of pensions, important vocabulary, and the difference between a pension and a salary. It also included an example using salary contributions and a quiz question.
+
+- Improved prompt:
+I am a parent living with my partner and our two children, aged 9 and 6.
+
+My 9-year-old child is asking why their grandmother does not work anymore.
+
+Explain pensions and retirement in a simple, friendly way that a 9-year-old child can understand.
+
+Use an everyday example or a short story. Avoid complicated financial terms and explain why people receive money after they stop working.
+
+Keep the explanation short and engaging.
+
+- Result:
+ChatGPT explained retirement and pensions using a simple story about Grandma. It compared pension savings to a piggy bank, explaining that people save money while working and receive money regularly after retirement. The explanation used simple language and an example suitable for a 9-year-old child.
+
+- What made the difference:
+The improved prompt provided the child's age, the specific question, and the required explanation style, helping ChatGPT produce a simple and age-appropriate answer.

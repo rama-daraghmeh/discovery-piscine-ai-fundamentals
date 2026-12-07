@@ -1,0 +1,208 @@
+# **Analysis of the Tenancy Agreement and Housing Code**
+
+Based exclusively on the tenancy agreement and the Housing Code of the Galactic Union provided, here are the answers to your four questions.
+
+## **1. What notice period does the lease require?**
+
+**The tenancy agreement requires a three-month notice period.**
+
+Under **Article 6.1 — Notice given by the tenant**, the lease states:
+
+> "The tenant may end the agreement at any time, subject to a notice period of THREE (3) MONTHS."
+
+The lease also specifies that notice must be given through one of the following methods:
+
+- Recorded delivery with acknowledgement of receipt.
+- Bailiff's notice.
+- Hand delivery against a signed receipt.
+
+However, this three-month period is subject to the mandatory provisions of the Housing Code. Therefore, the tenant may be entitled to a shorter notice period.
+
+## **2. Am I entitled to a reduced notice period? For what reason or reasons?**
+
+**Yes. You are entitled to a reduced notice period of one month for TWO independent reasons.**
+
+### **Reason 1: The property is located in a high-demand rental area.**
+
+Your flat is located in Light City, Ursa Minor Beta.
+
+Light City is explicitly included in the Housing Code's list of high-demand rental areas.
+
+**Relevant article: Article L-213, paragraph 1°**
+
+> "The notice period is reduced to one month in the following cases:
+>
+> 1° the home is located in a high-demand rental area, as listed in the appendix to this title;"
+
+The appendix specifically lists:
+
+> "Light City (Ursa Minor Beta)"
+
+Therefore, your property qualifies for the reduced notice period.
+
+### **Reason 2: Your employer is relocating you.**
+
+You stated that your employer is relocating you to Magrathea.
+
+**Relevant article: Article L-213, paragraph 2°**
+
+> "2° the tenant gets a first job, is relocated by their employer, loses their job, or finds a new job after losing one;"
+
+Your employer's relocation qualifies you independently for the one-month notice period.
+
+### **Important requirement**
+
+Article L-213 also states:
+
+> "A tenant who claims a reduced notice period must state the reason in their notice letter and provide proof of it when sending the letter. Otherwise, the three-month notice period applies."
+
+Therefore, you should:
+
+1. Mention that your home is in a high-demand rental area.
+2. Mention your employer's relocation to Magrathea.
+3. Attach proof of your employer's relocation.
+
+**Conclusion:** You qualify for a one-month notice period under two separate grounds. You can rely on either or both grounds.
+
+## **3. If I send my notice letter today, when is the earliest I can leave without paying extra rent? Is this compatible with my move in five weeks?**
+
+One-month notice applies
+
+According to the Housing Code, the notice period starts when the landlord receives your notice letter, not when you send it.
+
+**Relevant article: Article L-214**
+
+> "The notice period starts on the day the landlord RECEIVES the notice letter."
+
+Assuming:
+
+- You send your notice letter today, dec/7419.
+- The landlord receives it on the same day.
+- You correctly claim the reduced notice period and provide supporting proof.
+
+Your timeline would be:
+
+1. **7 December 2026**
+
+   Notice received by the landlord. The one-month notice period begins.
+2. **7 January 2027**
+
+   One-month notice period ends. You can leave without owing rent beyond this date.
+3. **11 January 2027**
+
+   Your planned relocation, five weeks after 7 December.
+
+### **Will you have to pay extra rent?**
+
+No, provided the landlord receives your notice on 7 December and you satisfy the requirements for reduced notice.
+
+In fact, Article L-215 states:
+
+> "The tenant only owes rent and charges for the duration of the notice period, unless the home is occupied before the end of the notice period by a new tenant, with the landlord's agreement."
+
+This means:
+
+- Your rent and charges remain payable during the one-month notice period.
+- You do not owe rent for the remaining period after the notice expires, even if you move out later.
+- If a new tenant occupies the property before the notice expires, with the landlord's agreement, your rent obligation ends earlier.
+
+Compatible with your relocation
+
+**Your move in five weeks is compatible with the one-month notice period.** You would be able to move to Magrathea after your tenancy notice period has expired.
+
+**Important assumption:** If the landlord receives your letter later than 7 December, the notice period will start on that later date, and the end date will move accordingly.
+
+## **4. Does the lease contain clauses forbidden by the Housing Code?**
+
+**Yes. I identified four clauses that conflict with the Housing Code.**
+
+Article L-220 establishes that certain contractual clauses are deemed unwritten, meaning they have no legal effect. The rest of the contract continues to apply.
+
+Here are the problematic clauses:
+
+### **1. Article 4.1 — Mandatory direct debit**
+
+**Lease clause:**
+
+> "The tenant agrees to pay the rent exclusively by direct debit from their bank account."
+
+**Relevant Housing Code: Article L-220(a)**
+
+> "Any clause in a tenancy agreement is deemed unwritten if it:
+>
+> a) requires the tenant to pay the rent by direct debit;"
+
+**Explanation:**
+
+The lease requires you to pay rent exclusively by direct debit. This is expressly forbidden by Article L-220(a).
+
+**Conclusion:** This clause is deemed unwritten and has no effect.
+
+### **2. Article 4.2 — Late payment penalty**
+
+**Lease clause:**
+
+> "Any late payment will automatically incur a penalty equal to 10% of the rent, per week of delay."
+
+**Relevant Housing Code: Article L-220(b)**
+
+> "b) provides for penalties or fines for late payment of rent or charges;"
+
+**Explanation:**
+
+The lease imposes a financial penalty for late rent payments. The Housing Code expressly prohibits such penalties.
+
+**Conclusion:** This clause is deemed unwritten and has no effect.
+
+### **3. Article 7.3 — Mandatory insurance with a specific insurer**
+
+**Lease clause:**
+
+> "The tenant must insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings."
+
+**Relevant Housing Code: Article L-220(d)**
+
+> "d) requires the tenant to take out insurance with an insurer chosen by the landlord;"
+
+**Explanation:**
+
+The lease requires you to purchase insurance exclusively from VOGON INSURANCE, which is the landlord's chosen partner.
+
+This directly conflicts with Article L-220(d).
+
+**Conclusion:** This clause is deemed unwritten and has no effect.
+
+### **4. Article 7.5 — Complete prohibition on pets**
+
+**Lease clause:**
+
+> "Keeping any pet whatsoever in the home is strictly forbidden."
+
+**Relevant Housing Code: Article L-220(c)**
+
+> "c) forbids the tenant from keeping a pet, except for species classified as dangerous (in particular the Ravenous Bugblatter Beast of Traal);"
+
+**Explanation:**
+
+The lease prohibits all pets without exception. However, the Housing Code prohibits contractual clauses that impose a general ban on keeping pets, subject to the exception for dangerous species.
+
+**Conclusion:** This clause is deemed unwritten and has no effect.
+
+## **Final summary**
+
+| Question                                 | Answer                                         |
+| ---------------------------------------- | ---------------------------------------------- |
+| 1. Lease notice period                   | 3 months                                       |
+| 2. Reduced notice period                 | 1 month                                        |
+| 3. Earliest departure without extra rent | 7 January 2027, assuming receipt on 7 December |
+| 4. Forbidden clauses                     | 4 clauses identified                           |
+
+**My recommendation:**
+
+Send your notice letter as soon as possible using recorded delivery with acknowledgement of receipt. Include both reasons for the reduced notice period (Light City's high-demand status and your employer's relocation) and attach proof of relocation.
+
+This is important because Article L-213 requires you to state the reason and provide proof when sending the notice.
+
+**One final distinction:** Although Article 6.1 of your lease requires three months' notice, Article L-213 of the Housing Code provides a mandatory one-month exception. Under Article L-210, the Housing Code's provisions are mandatory and a contract cannot depart from them to the tenant's detriment.
+
+Therefore, the one-month notice period takes precedence over the three-month contractual requirement.
